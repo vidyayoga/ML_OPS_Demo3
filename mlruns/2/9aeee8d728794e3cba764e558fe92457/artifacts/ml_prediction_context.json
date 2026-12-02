@@ -1,0 +1,21 @@
+{
+    "prediction": 1,
+    "probability": 0.5727520569975303,
+    "customer_data": {
+        "age": 42,
+        "job": "management",
+        "marital": "married",
+        "education": "tertiary",
+        "default": "no",
+        "balance": 1500,
+        "housing": "no",
+        "loan": "no",
+        "contact": "cellular",
+        "day": 15,
+        "month": "may",
+        "campaign": 1,
+        "pdays": -1,
+        "previous": 0,
+        "poutcome": "unknown"
+    }
+}
